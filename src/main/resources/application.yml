@@ -9,8 +9,9 @@ spring:
       key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
       value-deserializer: org.springframework.kafka.support.serializer.JsonDeserializer
       properties:
-        spring.json.trusted.packages: 'com.sbkc.model'
-        spring.json.value.default.type: 'com.sbkc.model.Customer'
+        spring.json.trusted.packages: com.sbkp.model,com.sbkc.model
+        spring.json.value.default.type: com.sbkc.model.Customer
+        spring.json.use.type.headers: false
 topic:
   name: TestTopic
 server:
